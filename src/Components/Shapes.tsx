@@ -1,4 +1,4 @@
-import Box from "@mui/material/Box/Box";
+import Box from "@mui/material/Box";
 import { useAppSelector } from "../store/hooks";
 
 export default function Shapes() {
@@ -11,7 +11,7 @@ export default function Shapes() {
         display: "flex",
         justifyContent: "center",
         flexWrap: "wrap",
-        width: `${numberСolumns + 2}90px`,
+        width: `${numberСolumns * 90}px`,
         margin: "0 auto",
       }}
     >

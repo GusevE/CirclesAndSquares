@@ -1,6 +1,6 @@
 import DensityMediumIcon from "@mui/icons-material/DensityMedium";
 import { Button, Checkbox, FormControlLabel } from "@mui/material";
-import Box from "@mui/material/Box/Box";
+import Box from "@mui/material/Box";
 
 import { useState } from "react";
 import { HeaderCheckboxType } from "../types/types";
