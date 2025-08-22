@@ -1,4 +1,4 @@
-import Typography from "@mui/material/Typography/Typography";
+import Typography from "@mui/material/Typography";
 import "./App.css";
 import Header from "./Components/Header";
 import Shapes from "./Components/Shapes"; 

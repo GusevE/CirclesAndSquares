@@ -1,12 +1,12 @@
-import FormControl from "@mui/material/FormControl/FormControl";
-import RadioGroup from "@mui/material/RadioGroup/RadioGroup";
-import Radio from "@mui/material/Radio/Radio";
-import Typography from "@mui/material/Typography/Typography";
-import TextField from "@mui/material/TextField/TextField";
+import FormControl from "@mui/material/FormControl";
+import RadioGroup from "@mui/material/RadioGroup";
+import Radio from "@mui/material/Radio";
+import Typography from "@mui/material/Typography";
+import TextField from "@mui/material/TextField";
 import Menu from "@mui/material/Menu";
-import FormControlLabel from "@mui/material/FormControlLabel/FormControlLabel";
-import Box from "@mui/material/Box/Box";
-import Checkbox from "@mui/material/Checkbox/Checkbox";
+import FormControlLabel from "@mui/material/FormControlLabel";
+import Box from "@mui/material/Box";
+import Checkbox from "@mui/material/Checkbox";
 
 import { Database } from "../DefaulData";
 import { ColorType, RadioButtonType } from "../types/types";
